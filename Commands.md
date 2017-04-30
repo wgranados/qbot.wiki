@@ -1,1 +1,1 @@
-test
+``commands.py`` delegates or handles most of the commands given by users. You can define your own commands here or have them defined in the plugins module. These are considered External Commands
