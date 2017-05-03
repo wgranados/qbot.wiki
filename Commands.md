@@ -1,18 +1,31 @@
-Every command is prefaced with ~, to separate it from regular chat. If the broadcast setting is
-higher than your current auth level, you will get a message prompting you to re-enter the command through PM.
+For the sake of this wiki page, you can assume that every command is prefixed with a '~'. In reality, this will be user defined in your ``details.yaml`` file. So, every command is prefaced with ~, to separate it from regular chat. If the broadcast setting is higher than user's current auth level, they will get a message prompting them to re-enter the command through PM.
 
 Standard commands
 -----------------
 
+- ``test`` : Prints the word test.
 - `commands` : Gives a link to this page.
-- `source` : Prints a link to this github repository.
+- `source`, `git` : Prints a link to this github repository.
 - `latex` : Returns a link with latex formated equations, for example:
             ``latex $\int \sqrt{1+\cos x + \sin x} dx$``
+- `machine` : Prints "I am the machine".
+- `dilbert`: Prints a URL to today's daily dilbert comic.
+- `xkcd`: One of three options, `xkcd` returns today's xkcd article, `xkcd rand` returns a random xkcd article from the beginning to the latest comic, `xkcd NUM` returns the specified comic number.
+- `partyparrot`, `pp`, `parrot, `party`: returns a picture of sirocco, `pp help` returns that shows all available siroccoes
+- `putnam`: Generates a random putnam problem and returns an imgur link
 - `calc` : Returns the result after arithmetic is applied on the equation, only +,-,* operators supported
-- `m`: Generates a string based on the convertation in the room
+- `m`, `markov`: Generates a string based on the conversation in the room
+- `owner`: returns the owner of the bot
 - `pick a, b, c, d...` : Randomly selects one of the entered options.
-
+- `commands`, `help`: Returns a link to this wiki page.
+- `explain`: Returns an explanation for the bot's name.
+- `get`: evaluates python expression using `eval` and returns result; for owner use own due to security reasons. 
+- `forcerestart`: restarts bot, for owner or room owner use only.
 - `[tier]poke` : Randomly selects one Pokémon from the viable tier list from [tier]. Supported tiers are Uber, OU, UU, RU, NU, PU, and LC.
+- `savedetails`: saves the current bot configuration for next time bot is restarted.
+- `newautojoin`: adds new room to autojoin list on boot.
+- `broadcast`: returns the current rank necessary to broadcast commands in the current room.
+- `setbroadcast`: sets the broadcast to the desired level. shortcuts are 'off', 'no', 'false'. Otherwise refer to normal roomranks '+', '%', '@', '#'.
 - `[tier]team` : Randomly generate a team that is usable in [tier]. Same restrictions as [tier]poke apply.
 - `team [tier]` : Select a random sample team in [tier], with the same restrictions as the above two.
 - `pokemon` : Entering any existing pokemon (for example ~kyogre) gives a link to their respective Smogon analysis page.
@@ -33,7 +46,7 @@ These commands are only allowed after relevant part enbling them through the all
 - `anagram new` : Generates a new anagram from a Pokémon or a move.
 - `anagram hint` : Display the hint for the current anagram
 - `anagram end` : Forcefully ends the current game, revealing the solution
-- Doing `~anagram` without any parameter prints out the current anagram if one exists.
+- Doing `anagram` without any parameter prints out the current anagram if one exists.
 
 
 ### Periodic Parser ###
@@ -44,14 +57,15 @@ to date with current IUPAC standards.
 - `periodic new`: generates a new periodic
 - `periodic hint`: Display a hint for the current word
 - `periodic end`: forcefully ends the current game, revealing the solution
-- Doing `~periodic` without any parameter prints out the current anagram if one exists.
+- `periodic help`: posts a link to a periodic table.
+- Doing `periodic` without any parameter prints out the current anagram if one exists.
 - `a` : Guess the solution. Everything after a is treated as the guess.
 
 
 #### Trivia ####
 Trivia is played in a 30 second guessing period and a 5 second wait between every question. Answers are only accepted during the answering period
 and not before or after. Games can be stopped at any point during either period.
-- `trivia start` : Begin a selfrepeating trivia session that will continue until cancelled.
+- `trivia start` : Begin a self-repeating trivia session that will continue until cancelled.
 - `trivia end/stop` : Stop the ongoing trivia session.
 - `ta` : Guess on the current question. This doesn't give a reply until after the time runs out.
 
@@ -71,8 +85,6 @@ Extended commands
 These commands are based on some form of moderating purpose,
 and as such require global or roomauth of some degree.
 
-- `broadcast` : Show the current required rank to broadcast command returns.
-- `setbroadcast` : Set the level required to broadcast. This is a global setting and not tied to single rooms.
 - `allowgames` True/False : Enable or disable the chatgames in the current room.
 - `[un]banuser [user]` : Room[un]bans [user] from any room the bot moderate.
 - `[un]banphrase [phrase]` : [un]Bans [phrase] in every room the bot moderate.
