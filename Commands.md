@@ -47,6 +47,8 @@ These commands are only allowed after relevant part enbling them through the all
 - `anagram hint` : Display the hint for the current anagram
 - `anagram end` : Forcefully ends the current game, revealing the solution
 - Doing `anagram` without any parameter prints out the current anagram if one exists.
+- `a` : Guess the solution. Everything after a is treated as the guess.
+
 
 
 ### Periodic Parser ###
@@ -59,7 +61,7 @@ to date with current IUPAC standards.
 - `periodic end`: forcefully ends the current game, revealing the solution
 - `periodic help`: posts a link to a periodic table.
 - Doing `periodic` without any parameter prints out the current anagram if one exists.
-- `a` : Guess the solution. Everything after a is treated as the guess.
+- `pa` : Guess the solution. Everything after pa is treated as the guess.
 
 
 #### Trivia ####
