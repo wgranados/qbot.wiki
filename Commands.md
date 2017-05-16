@@ -13,7 +13,7 @@ Standard commands
 - `xkcd`: One of three options, `xkcd` returns today's xkcd article, `xkcd rand` returns a random xkcd article from the beginning to the latest comic, `xkcd NUM` returns the specified comic number.
 - `partyparrot`, `pp`, `parrot, `party`: returns a picture of sirocco, `pp help` returns that shows all available siroccoes
 - `putnam`: Generates a random putnam problem and returns an imgur link
-- `calc` : Returns the result of arithemtic expression after being piped to `gcalccmd`(https://manned.org/gcalccmd/386693d0).  You may substitute variables like `calc x^2+cos(x), x`. input is 
+- `calc` : Returns the result of arithemtic expression after being piped to `gcalccmd`.  You may substitute variables like `calc x^2+cos(x), x`. input is 
 - `m`, `markov`: Generates a string based on the conversation in the room
 - `owner`: returns the owner of the bot
 - `pick a, b, c, d...` : Randomly selects one of the entered options.
