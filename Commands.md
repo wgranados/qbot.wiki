@@ -11,9 +11,9 @@ Standard commands
 - `machine` : Prints "I am the machine".
 - `dilbert`: Prints a URL to today's daily dilbert comic.
 - `xkcd`: One of three options, `xkcd` returns today's xkcd article, `xkcd rand` returns a random xkcd article from the beginning to the latest comic, `xkcd NUM` returns the specified comic number.
-- `partyparrot`, `pp`, `parrot, `party`: returns a picture of sirocco, `pp help` returns that shows all available siroccoes
+- `partyparrot`, `pp`, `parrot, `party`: returns a picture of sirocco, ``pp help``shows all available [siroccoes](http://cultofthepartyparrot.com/)
 - `putnam`: Generates a random putnam problem and returns an imgur link
-- `calc` : Returns the result of arithemtic expression after being piped to `gcalccmd`.  You may substitute variables like `calc x^2+cos(x), x`. input is 
+- `calc` : Returns the result of arithmetic expression after being piped to `gcalccmd`.  You may substitute variables like `calc x^2+cos(x), x`. input is 
 - `m`, `markov`: Generates a string based on the conversation in the room
 - `owner`: returns the owner of the bot
 - `pick a, b, c, d...` : Randomly selects one of the entered options.
@@ -40,7 +40,7 @@ Standard commands
 
 Chat Games
 ----------
-These commands are only allowed after relevant part enbling them through the allowgames command, and then it's only enabled for a single room. Only one of these can be played per room, so to play something else the first game has to end.
+These commands are only allowed after relevant part enabling them through the allowgames command, and then it's only enabled for a single room. Only one of these can be played per room, so to play something else the first game has to end.
 
 #### Anagram ####
 - `anagram new` : Generates a new anagram from a Pokémon or a move.
@@ -85,7 +85,7 @@ Extended commands
 -----------------
 
 These commands are based on some form of moderating purpose,
-and as such require global or roomauth of some degree.
+and as such require global or room auth of some degree.
 
 - `allowgames` True/False : Enable or disable the chatgames in the current room.
 - `[un]banuser [user]` : Room[un]bans [user] from any room the bot moderate.
